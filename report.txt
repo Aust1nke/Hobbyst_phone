@@ -1,0 +1,1 @@
+Changed footprint J3 from 'Connector_Card:microSD_HC_Molex_47219-2001' to 'Connector_Card:microSD_HC_Hirose_DM3D-SF': : OK
