@@ -1,0 +1,1 @@
+This project was my first attempt at designing a phone from scratch. This however is not a smartphone as is evident from the schematics, it showcases, power electronics, sensor interfacing and also communication protocols.
